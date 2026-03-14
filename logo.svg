@@ -1,0 +1,8 @@
+<svg width="120" height="90" viewBox="0 0 120 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Red square background -->
+  <rect x="0" y="0" width="90" height="90" rx="6" fill="#c0392b"/>
+  <!-- White V shape -->
+  <polyline points="18,20 45,70 72,20" fill="none" stroke="#f5f2eb" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Dot accent -->
+  <circle cx="108" cy="75" r="10" fill="#c0392b"/>
+</svg>
